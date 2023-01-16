@@ -3,3 +3,9 @@ The `volvo-cem-cracker` is a DIY project that allows individuals to gain access 
 Complete with detailed documentation, including a suggested hardware layout illustrated in the `schematic.png` file found in the `docs` folder, this project is designed for use by experienced hobbyists and should only be used on vehicles that the user legally owns. 
 
 Please pick a platform for information about specific instructions 
+
+[Platform 1 (P1)](https://github.com/jackw163/volvo-cem-cracker/wiki/P1)
+
+[Platform 2 (P2)](https://github.com/jackw163/volvo-cem-cracker/wiki/P2)
+
+[Platform 3 (P3)](https://github.com/jackw163/volvo-cem-cracker/wiki/P3)
