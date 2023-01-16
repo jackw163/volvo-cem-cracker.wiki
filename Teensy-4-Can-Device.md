@@ -18,7 +18,7 @@ This part is very generic, any obd2 cable or male connector should work though t
 ## Cables
 Can should be twisted for as much of the length as possible, cat 5e or 6 cables are good for this as they are pre-twisted and are designed to be a similar impedance to CAN, power cables should be the right gauge to effectively distribute power etc.
 
-##Schematic
+## Schematic
 
 ![Schematic](https://github.com/vtl/volvo-cem-cracker/blob/p3/doc/schematic.png) 
 
