@@ -2,6 +2,7 @@ The volvo-cem-cracker project is based on a Teensy 4 microcontroller, but any Ar
 
 ## Special USB Cable
 When powering the volvo-cem-cracker device, either from an external power source or the OBD2 port, you will need to cut the trace on the back of the Teensy that separates the USB 5V and the 5V from the pin. Alternatively, you can cut the red 5V power cable inside a micro-USB cable to prevent mixing the 5V from the USB and the 5V running the board, this created cable is called the special USB cable. Please note this cable is only for when the device is working in the car and running from external power!
+
 ![Special USB](https://www.pjrc.com/teensy/external_power_3.jpg)
 
 ## Power
