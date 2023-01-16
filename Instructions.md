@@ -4,10 +4,10 @@ Complete with detailed documentation, including a suggested hardware layout illu
 
 Please pick a platform for information about specific instructions 
 
-[Platform 1 (P1)](https://github.com/jackw163/volvo-cem-cracker/wiki/P1)
+[Platform 1 (P1)](https://github.com/vtl/volvo-cem-cracker/wiki/P1)
 
-[Platform 2 (P2)](https://github.com/jackw163/volvo-cem-cracker/wiki/P2)
+[Platform 2 (P2)](https://github.com/vtl/volvo-cem-cracker/wiki/P2)
 
-[Platform 3 (P3)](https://github.com/jackw163/volvo-cem-cracker/wiki/P3)
+[Platform 3 (P3)](https://github.com/vtl/volvo-cem-cracker/wiki/P3)
 
-[Teensy 4 Can Device](https://github.com/jackw163/volvo-cem-cracker/wiki/Teensy-4-Can-Device)
+[Teensy 4 Can Device](https://github.com/vtl/volvo-cem-cracker/wiki/Teensy-4-Can-Device)
