@@ -10,4 +10,4 @@ Please pick a platform for information about specific instructions
 
 [Platform 3 (P3)](https://github.com/jackw163/volvo-cem-cracker/wiki/P3)
 
-[Teensy 4 Can Device](https://github.com/jackw163/volvo-cem-cracker/wiki/CanDevice)
+[Teensy 4 Can Device](https://github.com/jackw163/volvo-cem-cracker/wiki/Teensy-4-Can-Device)
